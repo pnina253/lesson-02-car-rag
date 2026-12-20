@@ -1,0 +1,19 @@
+# Cache
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+secrets.json
+
+# IDE
+.idea/
+.vscode/
